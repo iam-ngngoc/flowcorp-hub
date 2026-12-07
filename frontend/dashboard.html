@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard - FlowCorp Hub</title>
+  </head>
+  <body>
+    <h1>Dashboard - Quan ly tai lieu</h1>
+    <button id="logout-btn" type="button">Dang xuat</button>
+    <hr />
+
+    <!-- Khu vuc hien thi thong bao trang thai hoac loi -->
+    <div id="message"></div>
+
+    <h2>Tao tai lieu moi</h2>
+    <form id="create-doc-form">
+      <p>
+        <label for="doc-title">Tieu de:</label><br />
+        <input id="doc-title" name="title" type="text" required />
+      </p>
+      <p>
+        <label for="doc-content">Noi dung:</label><br />
+        <textarea id="doc-content" name="content" rows="4" required></textarea>
+      </p>
+      <button type="submit">Luu tai lieu</button>
+    </form>
+
+    <hr />
+
+    <h2>Chi tiet tai lieu</h2>
+    <div id="doc-detail">Chua chon tai lieu nao.</div>
+
+    <hr />
+
+    <h2>Danh sach tai lieu</h2>
+    <ul id="doc-list"></ul>
+
+    <!-- Nap api.js truoc de dashboard.js su dung duoc apiRequest() -->
+    <script src="js/api.js" defer></script>
+    <script src="js/dashboard.js" defer></script>
+  </body>
+</html>

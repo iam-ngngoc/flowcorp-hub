@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dang nhap - FlowCorp Hub</title>
+  </head>
+  <body>
+    <h1>Dang nhap - FlowCorp Hub</h1>
+    <p>Chua co tai khoan? <a href="register.html">Dang ky ngay</a></p>
+    <hr />
+
+    <!-- Khu vuc hien thi thong bao loi hoac trang thai -->
+    <div id="message"></div>
+
+    <form id="login-form">
+      <p>
+        <label for="login-username">Username:</label><br />
+        <input id="login-username" name="username" type="text" required />
+      </p>
+      <p>
+        <label for="login-password">Password:</label><br />
+        <input id="login-password" name="password" type="password" required />
+      </p>
+      <button type="submit">Dang nhap</button>
+    </form>
+
+    <!-- Nap api.js truoc de login.js goi duoc ham apiRequest() -->
+    <script src="js/api.js" defer></script>
+    <script src="js/login.js" defer></script>
+  </body>
+</html>
